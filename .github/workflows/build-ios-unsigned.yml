@@ -6,6 +6,12 @@ on:
 
   workflow_dispatch:
   
+  push:
+  
+    branches:
+    
+      - ios-build-temp
+      
 
 
 permissions:
@@ -112,6 +118,9 @@ jobs:
           
           retention-days: 7
           
+
+
+
 
 
 
